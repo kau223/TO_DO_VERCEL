@@ -1,0 +1,10 @@
+bin/
+obj/
+.vs/
+*.user
+*.suo
+.env
+launchSettings.json
+appsettings.json
+appsettings.Development.json
+progresso.txt

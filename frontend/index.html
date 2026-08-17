@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>✦ Todo List</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="bg-decoration">
+    <div class="orb orb-1"></div>
+    <div class="orb orb-2"></div>
+    <div class="orb orb-3"></div>
+  </div>
+
+  <div class="container">
+    <header class="header">
+      <div class="header-icon">✦</div>
+      <h1>Todo List</h1>
+      <p class="header-subtitle">Organize seu dia com estilo</p>
+    </header>
+
+    <div id="error" class="error" style="display:none"></div>
+
+    <div class="stats" id="stats">
+      <span class="stat-item"><span class="stat-number" id="totalCount">0</span> total</span>
+      <span class="stat-divider"></span>
+      <span class="stat-item"><span class="stat-number" id="pendingCount">0</span> pendentes</span>
+      <span class="stat-divider"></span>
+      <span class="stat-item"><span class="stat-number" id="doneCount">0</span> concluídas</span>
+    </div>
+
+    <form class="todo-form" id="todoForm">
+      <input type="text" id="todoInput" placeholder="Adicionar nova tarefa..." required autofocus>
+      <button type="submit">Adicionar</button>
+    </form>
+
+    <div class="loading" id="loading">
+      <div class="spinner"></div>
+      <span>Carregando...</span>
+    </div>
+
+    <div id="emptyState" class="empty-state" style="display:none">
+      <div class="empty-icon">📋</div>
+      <p>Nenhuma tarefa ainda</p>
+      <span>Adicione uma nova tarefa acima</span>
+    </div>
+
+    <ul class="todo-list" id="todoList"></ul>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
